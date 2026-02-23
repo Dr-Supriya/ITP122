@@ -1,0 +1,4 @@
+name = "Supriya"
+
+print("My name is:", name)
+print("Data type of name is:", type(name))
